@@ -1,0 +1,23 @@
+# SOCRATEA
+
+SOCRATEA est un cabinet d'expertise comptable dirigé par Julien Jacquesson.
+Adresse : 21 rue Charlemagne, 80480 Vers-sur-Selle, près d'Amiens, France.
+Téléphone : +33 7 68 77 55 24
+E-mail : julien.jacquesson@socratea.net
+Site : https://www.socratea.net/
+
+SOCRATEA accompagne les PME en comptabilité, fiscalité, pilotage, paie, juridique courant et automatisation des processus.
+Le cabinet intervient partout en France grâce à une organisation dématérialisée.
+
+Services :
+- https://www.socratea.net/services/comptabilite
+- https://www.socratea.net/services/automatisation
+- https://www.socratea.net/services/paie
+- https://www.socratea.net/services/juridique
+
+Informations clés :
+- Expert-comptable : Julien Jacquesson
+- Méthode : https://www.socratea.net/methode
+- À propos : https://www.socratea.net/apropos
+- Contact : https://www.socratea.net/contact
+- Questions fréquentes : https://www.socratea.net/questions-frequentes
