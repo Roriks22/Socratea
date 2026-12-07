@@ -5,16 +5,26 @@ import styles from "../../styles/StyleAliases.module.scss";
 const MentionsHome = () => {
   RevealOnScroll();
   return (
-    <section className={`${styles.mentionsHome}`} aria-labelledby="mentions-title">
+    <section
+      className={`${styles.mentionsHome}`}
+      aria-labelledby="mentions-title"
+    >
       <div className={`${styles.container}`}>
         <div className={`${styles.legalContent}`}>
-          <h2 id="mentions-title" className={`${styles.reveal} ${styles.reveal1}`}>
+          <h2
+            id="mentions-title"
+            className={`${styles.reveal} ${styles.reveal1}`}
+          >
             Mentions légales
           </h2>
           <span className={`${styles.reveal} ${styles.reveal1}`}>
-            Dernière mise à jour : 26 Juin 2026
+            Dernière mise à jour : 07 Décembre 2026
           </span>
-          <h2 className={`${styles.premierH2} ${styles.reveal} ${styles.reveal2}`}>Éditeur du site</h2>
+          <h2
+            className={`${styles.premierH2} ${styles.reveal} ${styles.reveal2}`}
+          >
+            Éditeur du site
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Le présent site est édité par <strong>SOCRATEA</strong>, entreprise
             unipersonnelle à responsabilité limitée au capital de
@@ -24,7 +34,8 @@ const MentionsHome = () => {
             80480 Vers-sur-Selle <br />
             Numéro SIREN : <em>108033028</em> <br />
             Numéro de TVA intracommunautaire : <em>FR77108033028</em> <br />
-            Téléphone : <strong className={`${styles.strongTel}`}>
+            Téléphone :{" "}
+            <strong className={`${styles.strongTel}`}>
               07 68 77 55 24
             </strong>{" "}
             <br />
@@ -35,13 +46,17 @@ const MentionsHome = () => {
               </a>
             </strong>
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Directeur de la publication</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Directeur de la publication
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Le directeur de la publication est{" "}
             <strong>Julien Jacquesson</strong>, en qualité de gérant de
             SOCRATEA.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Activité professionnelle</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Activité professionnelle
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             SOCRATEA exerce une activité d’expertise comptable réglementée en
             France. <br />
@@ -58,11 +73,15 @@ const MentionsHome = () => {
             </strong>
             <strong className={`${styles.strongTel}`}>03 20 15 80 80</strong>
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Conception et réalisation</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Conception et réalisation
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Conception éditoriale : <strong>SOCRATEA</strong>
           </p>
-          <div className={`${styles.developerCard} ${styles.reveal} ${styles.reveal2}`}>
+          <div
+            className={`${styles.developerCard} ${styles.reveal} ${styles.reveal2}`}
+          >
             <h3>Développement du site</h3>
             <p>
               Site conçu et développé par : <strong>RomDevix</strong>,
@@ -75,7 +94,10 @@ const MentionsHome = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <i className={`${styles.faBrands} ${styles.faInstagram}`} aria-hidden="true"></i>
+                <i
+                  className={`${styles.faBrands} ${styles.faInstagram}`}
+                  aria-hidden="true"
+                ></i>
                 Instagram
               </a>
               <a
@@ -83,7 +105,11 @@ const MentionsHome = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <i className={`${styles.faBrands} ${styles.faTiktok}`} aria-hidden="true"></i>TikTok
+                <i
+                  className={`${styles.faBrands} ${styles.faTiktok}`}
+                  aria-hidden="true"
+                ></i>
+                TikTok
               </a>
             </div>
           </div>
@@ -97,9 +123,12 @@ const MentionsHome = () => {
             2 rue Kellermann <br />
             59100 Roubaix <br />
             France <br />
-            Téléphone : <strong className={`${styles.strongTel}`}>09 72 10 10 07</strong>
+            Téléphone :{" "}
+            <strong className={`${styles.strongTel}`}>09 72 10 10 07</strong>
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Propriété intellectuelle</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Propriété intellectuelle
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Le site, sa structure et les éléments qui le composent, notamment
             les textes, photographies, illustrations, éléments graphiques, logos
@@ -112,7 +141,9 @@ const MentionsHome = () => {
             soit, nécessite l’autorisation écrite préalable de SOCRATEA, sauf
             dans les cas expressément autorisés par la loi.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Contenu du site</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Contenu du site
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             SOCRATEA veille à fournir des informations aussi exactes et à jour
             que possible. <br />
@@ -126,7 +157,9 @@ const MentionsHome = () => {
             SOCRATEA peut modifier, compléter ou mettre à jour les contenus du
             site à tout moment.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Liens vers des services externes</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Liens vers des services externes
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Le site peut contenir des liens vers des sites, plateformes ou
             services exploités par des tiers. <br />
@@ -134,7 +167,9 @@ const MentionsHome = () => {
             fonctionnement de ces services externes et ne peut être tenue
             responsable des informations ou services qu’ils proposent.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Données personnelles</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Données personnelles
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Les modalités de collecte et de traitement des données personnelles,
             les services tiers utilisés ainsi que les conditions d’exercice de
@@ -153,7 +188,9 @@ const MentionsHome = () => {
               </a>
             </strong>
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Cookies et services tiers</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Cookies et services tiers
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Le site peut utiliser des services tiers nécessaires à son
             fonctionnement, notamment pour la prise de rendez-vous ou l’envoi de
@@ -171,7 +208,8 @@ const MentionsHome = () => {
             <strong>SOCRATEA</strong> <br />
             21 rue Charlemagne <br />
             80480 Vers-sur-Selle <br />
-            Téléphone : <strong className={`${styles.strongTel}`}>
+            Téléphone :{" "}
+            <strong className={`${styles.strongTel}`}>
               07 68 77 55 24
             </strong>{" "}
             <br />
