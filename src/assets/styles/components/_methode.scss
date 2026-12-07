@@ -458,6 +458,7 @@
 
       img {
         width: clamp(800px, 100vw, 2000px);
+        height: auto;
       }
     }
 
@@ -578,6 +579,7 @@
               display: block;
               width: 520px;
               max-width: 100%;
+              height: auto;
               margin-bottom: 35px;
             }
             p {
