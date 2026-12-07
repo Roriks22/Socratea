@@ -10,11 +10,14 @@ const ConfidentialiteHome = () => {
     >
       <div className={`${styles.container}`}>
         <div className={`${styles.legalContent}`}>
-          <h2 id="confidentialite-title" className={`${styles.reveal} ${styles.reveal1}`}>
+          <h2
+            id="confidentialite-title"
+            className={`${styles.reveal} ${styles.reveal1}`}
+          >
             Politique de confidentialité
           </h2>
           <span className={`${styles.reveal} ${styles.reveal1}`}>
-            Dernière mise à jour : 26 Juin 2026
+            Dernière mise à jour : 07 Décembre 2026
           </span>
           <p className={`${styles.reveal} ${styles.reveal1}`}>
             Le cabinet SOCRATEA veille à la protection de vos données
@@ -24,7 +27,9 @@ const ConfidentialiteHome = () => {
             de contact ou prenez rendez-vous, pourquoi elles sont utilisées,
             combien de temps elles sont conservées et quels sont vos droits.
           </p>
-          <h2 className={`${styles.premierH2} ${styles.reveal} ${styles.reveal1}`}>
+          <h2
+            className={`${styles.premierH2} ${styles.reveal} ${styles.reveal1}`}
+          >
             Responsable du traitement
           </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
@@ -43,7 +48,8 @@ const ConfidentialiteHome = () => {
               </a>
             </strong>{" "}
             <br />
-            Téléphone : <strong className={`${styles.strongTel}`}>
+            Téléphone :{" "}
+            <strong className={`${styles.strongTel}`}>
               07 68 77 55 24
             </strong>{" "}
             <br />
@@ -81,7 +87,9 @@ const ConfidentialiteHome = () => {
             nécessaires au traitement de votre demande et à ne pas communiquer
             de données sensibles dans le formulaire de contact.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Finalités et bases juridiques</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Finalités et bases juridiques
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Les données collectées peuvent être utilisées pour : <br />
             <strong className={`${styles.titreStrong}`}>
@@ -123,7 +131,9 @@ const ConfidentialiteHome = () => {
             lorsque la loi, une autorité compétente ou la défense des droits de
             SOCRATEA l’impose. <br />
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Formulaire de contact</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Formulaire de contact
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Le formulaire de contact vous permet de transmettre une demande à
             SOCRATEA. <br />
@@ -151,7 +161,9 @@ const ConfidentialiteHome = () => {
             Pour en savoir plus, vous pouvez consulter la politique de
             confidentialité d’EmailJS.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Prise de rendez-vous avec Cal.eu</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Prise de rendez-vous avec Cal.eu
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Le site intègre un module de prise de rendez-vous fourni par{" "}
             <strong>Cal.eu</strong>, service proposé par{" "}
@@ -198,7 +210,9 @@ const ConfidentialiteHome = () => {
             la protection du service. <br />
             OVH intervient en qualité de prestataire technique d’hébergement.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Destinataires des données</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Destinataires des données
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Les données sont accessibles uniquement :{" "}
           </p>
@@ -254,7 +268,9 @@ const ConfidentialiteHome = () => {
             Vous pouvez contacter SOCRATEA pour obtenir davantage d’informations
             sur les garanties applicables.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Durées de conservation</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Durées de conservation
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Les données sont conservées pendant une durée adaptée à la finalité
             pour laquelle elles ont été recueillies. <br />
@@ -280,7 +296,10 @@ const ConfidentialiteHome = () => {
             la durée de la relation, puis pendant les délais imposés par les
             obligations légales, réglementaires, comptables et professionnelles
             applicables au cabinet. <br />
-            <strong className={`${styles.titreStrong}`}>Données techniques</strong> <br />
+            <strong className={`${styles.titreStrong}`}>
+              Données techniques
+            </strong>{" "}
+            <br />
             Les journaux et données techniques sont conservés pendant la durée
             strictement nécessaire au fonctionnement, à la sécurité et à la
             protection du site, dans la limite des durées appliquées par
@@ -294,13 +313,15 @@ const ConfidentialiteHome = () => {
             aux données personnelles sont conservées pendant la durée nécessaire
             à son traitement et à la justification de la réponse apportée.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Cookies et autres traceurs</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Cookies et autres traceurs
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             SOCRATEA utilise Google Analytics comme outil facultatif de mesure
             d’audience. <br />
-            Aucun cookie statistique n’est déposé avant votre accord : un bandeau
-            vous permet d’accepter ou de refuser cet outil. Votre choix est
-            conservé sur votre appareil et peut être modifié en effaçant les
+            Aucun cookie statistique n’est déposé avant votre accord : un
+            bandeau vous permet d’accepter ou de refuser cet outil. Votre choix
+            est conservé sur votre appareil et peut être modifié en effaçant les
             données locales du navigateur. Lorsque vous acceptez, Google
             Analytics peut déposer des cookies tels que _ga et _ga_* pour
             mesurer les visites. <br />
@@ -317,7 +338,9 @@ const ConfidentialiteHome = () => {
             essentiels sont ajoutés au site, un dispositif de recueil et de
             gestion du consentement sera mis en place avant leur activation.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Sécurité des données</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Sécurité des données
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             SOCRATEA met en œuvre des mesures techniques et organisationnelles
             adaptées afin de limiter les risques de perte, d’accès non autorisé,
@@ -372,7 +395,9 @@ const ConfidentialiteHome = () => {
               </a>
             </strong>
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Absence de décision automatisée</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Absence de décision automatisée
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Les données collectées par le site ne sont pas utilisées pour
             prendre une décision entièrement automatisée produisant des effets
@@ -380,7 +405,9 @@ const ConfidentialiteHome = () => {
             Elles ne sont pas utilisées pour établir un profil commercial
             automatisé.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Liens vers des sites tiers</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Liens vers des sites tiers
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             Le site peut contenir des liens vers des plateformes ou sites
             exploités par des tiers, notamment Cal.eu ou LinkedIn. <br />
@@ -389,7 +416,9 @@ const ConfidentialiteHome = () => {
             SOCRATEA n’est pas responsable des traitements réalisés directement
             par ces services pour leurs propres finalités.
           </p>
-          <h2 className={`${styles.reveal} ${styles.reveal2}`}>Modification de la politique</h2>
+          <h2 className={`${styles.reveal} ${styles.reveal2}`}>
+            Modification de la politique
+          </h2>
           <p className={`${styles.reveal} ${styles.reveal2}`}>
             La présente politique peut être mise à jour afin de tenir compte :
           </p>
@@ -419,7 +448,8 @@ const ConfidentialiteHome = () => {
               </a>
             </strong>{" "}
             <br />
-            Téléphone : <strong className={`${styles.strongTel}`}>07 68 77 55 24</strong>
+            Téléphone :{" "}
+            <strong className={`${styles.strongTel}`}>07 68 77 55 24</strong>
           </p>
         </div>
       </div>
