@@ -47,7 +47,6 @@ jobs:
 
       - name: Remplacer le site compilé
         run: |
-          cp source/.htaccess source/out/.htaccess
           rsync -av --delete \
             --exclude='.git/' \
             source/out/ publication/
