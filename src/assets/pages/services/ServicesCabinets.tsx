@@ -28,7 +28,7 @@ const ServicesCabinets = () => {
         <div className={`${styles.heroCtaGroup} ${styles.revealLeft}`}>
           <button
             className={`${styles.btn} ${styles.btnSecondary}`}
-            onClick={() => router.push("/pour-les-cabinets")}
+            onClick={() => router.push("/pour-les-cabinets/")}
           >
             Découvrir l’accompagnement des cabinets
             <svg

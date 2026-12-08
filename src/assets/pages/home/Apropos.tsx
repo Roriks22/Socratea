@@ -35,7 +35,7 @@ const Apropos = () => {
             C’est de cette double expérience qu’est né SOCRATEA.
           </p>
           <div className={`${styles.btnParcours} ${styles.revealLeft}`}>
-            <Link href="/apropos" className={`${styles.btnClickParcours}`}>
+            <Link href="/apropos/" className={`${styles.btnClickParcours}`}>
               Découvrir son parcours
             </Link>
           </div>

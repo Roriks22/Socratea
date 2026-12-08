@@ -17,7 +17,7 @@ const Pole4Header = () => {
           <nav className={`${styles.breadcrumb} ${styles.reveal} ${styles.reveal1}`} aria-label="Fil d'Ariane">
             <Link href="/">Accueil</Link>
             <span className={`${styles.sep}`}>/</span>
-            <Link href="/services" className={`${styles.spanServices}`}>
+            <Link href="/services/" className={`${styles.spanServices}`}>
               Nos services
             </Link>
             <span className={`${styles.sep}`}>/</span>

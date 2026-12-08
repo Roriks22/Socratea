@@ -44,7 +44,7 @@ const Header = () => {
                 <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
             </a>
-            <Link href="/methode" className={`${styles.btn} ${styles.btnSecondary} ${styles.onDark}`}>
+            <Link href="/methode/" className={`${styles.btn} ${styles.btnSecondary} ${styles.onDark}`}>
               Découvrir notre méthode
             </Link>
           </div>

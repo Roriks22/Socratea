@@ -187,7 +187,7 @@ const MentionsHome = () => {
             vos droits sont présentés dans la page{" "}
             <strong>
               {" "}
-              <Link href="/confidentialite">Politique de confidentialité.</Link>
+              <Link href="/confidentialite/">Politique de confidentialité.</Link>
             </strong>{" "}
             <br />
             Pour toute question relative à vos données personnelles, vous pouvez
@@ -210,7 +210,7 @@ const MentionsHome = () => {
             éventuels mécanismes de consentement sont précisées dans la{" "}
             <strong>
               {" "}
-              <Link href="/confidentialite">Politique de confidentialité.</Link>
+              <Link href="/confidentialite/">Politique de confidentialité.</Link>
             </strong>{" "}
           </p>
           <h2 className={`${styles.reveal} ${styles.reveal2}`}>Contact</h2>

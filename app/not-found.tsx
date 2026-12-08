@@ -42,15 +42,15 @@ export default function NotFound() {
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
             </Link>
-            <Link href="/services" className={styles.secondary}>
+            <Link href="/services/" className={styles.secondary}>
               Découvrir nos services
             </Link>
           </div>
 
           <nav className={styles.links} aria-label="Pages principales">
-            <Link href="/methode">Notre méthode</Link>
-            <Link href="/apropos">À propos</Link>
-            <Link href="/contact">Nous contacter</Link>
+            <Link href="/methode/">Notre méthode</Link>
+            <Link href="/apropos/">À propos</Link>
+            <Link href="/contact/">Nous contacter</Link>
           </nav>
         </section>
       </div>

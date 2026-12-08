@@ -44,7 +44,7 @@ const ContactAgenda = () => {
               <p className={`${styles.calPrivacyLink}`}>
                 Pour en savoir plus, consultez notre{" "}
                 <Link
-                  href="/confidentialite"
+                  href="/confidentialite/"
                   aria-label="Lire la politique de confidentialité"
                 >
                   politique de confidentialité

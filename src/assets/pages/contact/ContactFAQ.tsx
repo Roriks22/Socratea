@@ -20,7 +20,7 @@ const ContactFAQ = () => {
         <div className={`${styles.heroCtaGroup} ${styles.revealLeft}`}>
           <button
             className={`${styles.btn} ${styles.btnSecondary}`}
-            onClick={() => router.push("/questions-frequentes")}
+            onClick={() => router.push("/questions-frequentes/")}
           >
             Consulter les questions fréquentes
             <svg

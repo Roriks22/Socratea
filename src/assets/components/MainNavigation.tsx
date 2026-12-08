@@ -49,22 +49,22 @@ const MainNavigation = () => {
         <nav className={`${styles.nav}`} aria-label="Navigation principale">
           <ul className={`${styles.navLinks}`}>
             <li>
-              <Link href="/methode" onClick={() => handleScrollTop("/methode")}>
+              <Link href="/methode/" onClick={() => handleScrollTop("/methode")}>
                 Méthode
               </Link>
             </li>
             <li>
-              <Link href="/services" onClick={() => handleScrollTop("/services")}>
+              <Link href="/services/" onClick={() => handleScrollTop("/services")}>
                 Services
               </Link>
             </li>
             <li>
-              <Link href="/apropos" onClick={() => handleScrollTop("/apropos")}>
+              <Link href="/apropos/" onClick={() => handleScrollTop("/apropos")}>
                 À propos
               </Link>
             </li>
             <li>
-              <Link href="/contact" onClick={() => handleScrollTop("/contact")}>
+              <Link href="/contact/" onClick={() => handleScrollTop("/contact")}>
                 Contact
               </Link>
             </li>
@@ -111,22 +111,22 @@ const MainNavigation = () => {
       >
         <ul>
           <li>
-            <Link href="/methode" onClick={() => setMenuOpen(false)}>
+            <Link href="/methode/" onClick={() => setMenuOpen(false)}>
               Méthode
             </Link>
           </li>
           <li>
-            <Link href="/services" onClick={() => setMenuOpen(false)}>
+            <Link href="/services/" onClick={() => setMenuOpen(false)}>
               Services
             </Link>
           </li>
           <li>
-            <Link href="/apropos" onClick={() => setMenuOpen(false)}>
+            <Link href="/apropos/" onClick={() => setMenuOpen(false)}>
               À propos
             </Link>
           </li>
           <li>
-            <Link href="/contact" onClick={() => setMenuOpen(false)}>
+            <Link href="/contact/" onClick={() => setMenuOpen(false)}>
               Contact
             </Link>
           </li>

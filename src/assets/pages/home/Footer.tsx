@@ -57,7 +57,7 @@ const Footer = () => {
               <ul>
                 <li>
                   <Link
-                    href="/methode"
+                    href="/methode/"
                     onClick={() => handleScrollTop("/methode")}
                   >
                     Notre méthode
@@ -65,7 +65,7 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
-                    href="/apropos"
+                    href="/apropos/"
                     onClick={() => handleScrollTop("/apropos")}
                   >
                     À propos
@@ -73,7 +73,7 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
-                    href="/contact"
+                    href="/contact/"
                     onClick={() => handleScrollTop("/contact")}
                   >
                     Contact
@@ -81,7 +81,7 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
-                    href="/questions-frequentes"
+                    href="/questions-frequentes/"
                     onClick={() => handleScrollTop("/questions-frequentes")}
                   >
                     Questions fréquentes
@@ -94,7 +94,7 @@ const Footer = () => {
               <ul>
                 <li>
                   <Link
-                    href="/services/comptabilite"
+                    href="/services/comptabilite/"
                     onClick={() => handleScrollTop("/services/comptabilite")}
                   >
                     Comptabilité et pilotage
@@ -102,7 +102,7 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
-                    href="/services/automatisation"
+                    href="/services/automatisation/"
                     onClick={() => handleScrollTop("/services/automatisation")}
                   >
                     Automatisation <br />
@@ -111,7 +111,7 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
-                    href="/services/paie"
+                    href="/services/paie/"
                     onClick={() => handleScrollTop("/services/paie")}
                   >
                     Social et paie
@@ -119,7 +119,7 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
-                    href="/services/juridique"
+                    href="/services/juridique/"
                     onClick={() => handleScrollTop("/services/juridique")}
                   >
                     Juridique
@@ -127,7 +127,7 @@ const Footer = () => {
                 </li>
                 <li>
                   <Link
-                    href="/pour-les-cabinets"
+                    href="/pour-les-cabinets/"
                     onClick={() => handleScrollTop("/pour-les-cabinets")}
                   >
                     Pour les cabinets
@@ -168,13 +168,13 @@ const Footer = () => {
           </div>
           <div className={`${styles.footerLegal}`}>
             <Link
-              href="/mentions-legales"
+              href="/mentions-legales/"
               onClick={() => handleScrollTop("/mentions-legales")}
             >
               Mentions légales
             </Link>
             <Link
-              href="/confidentialite"
+              href="/confidentialite/"
               onClick={() => handleScrollTop("/confidentialite")}
             >
               Politique de confidentialité

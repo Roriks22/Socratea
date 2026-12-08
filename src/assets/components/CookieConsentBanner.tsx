@@ -122,7 +122,7 @@ const CookieConsentBanner = () => {
           mesurer l'audience du site. Vous pouvez accepter ou refuser ces
           mesures statistiques.
         </p>
-        <Link href="/confidentialite" className={`${styles.cookieConsentPolicy}`}>
+        <Link href="/confidentialite/" className={`${styles.cookieConsentPolicy}`}>
           Politique de confidentialité
         </Link>
       </div>

@@ -20,7 +20,7 @@ const Pole3Header = () => {
 
             <span className={`${styles.sep}`}>/</span>
 
-            <Link href="/services" className={`${styles.spanServices}`}>
+            <Link href="/services/" className={`${styles.spanServices}`}>
               Nos services
             </Link>
 

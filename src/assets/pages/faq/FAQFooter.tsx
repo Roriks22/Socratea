@@ -19,7 +19,7 @@ const FAQFooter = () => {
           </p>
         </div>
         <div className={`${styles.heroCtaGroup} ${styles.revealLeft}`}>
-          <Link href="/contact#agenda" className={`${styles.btn} ${styles.btnPrimary}`}>
+          <Link href="/contact/#agenda" className={`${styles.btn} ${styles.btnPrimary}`}>
             Prendre rendez-vous
             <svg
               className={`${styles.arrow}`}
@@ -35,7 +35,7 @@ const FAQFooter = () => {
             </svg>
           </Link>
 
-          <Link href="/contact#formulaire" className={`${styles.btn} ${styles.btnSecondary} ${styles.onDark}`}>
+          <Link href="/contact/#formulaire" className={`${styles.btn} ${styles.btnSecondary} ${styles.onDark}`}>
             Nous écrire
           </Link>
         </div>

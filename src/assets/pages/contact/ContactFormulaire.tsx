@@ -376,7 +376,7 @@ const ContactFormulaire = () => {
                     Les informations transmises sont utilisées par SOCRATEA pour
                     répondre à votre demande. Pour en savoir plus sur leur
                     utilisation et sur vos droits, consultez notre {""}
-                    <Link href="/confidentialite">
+                    <Link href="/confidentialite/">
                       politique de confidentialité.
                     </Link>
                   </p>

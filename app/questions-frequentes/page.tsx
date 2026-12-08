@@ -21,7 +21,7 @@ export default function Page() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://www.socratea.net/questions-frequentes#faq",
+    "@id": "https://www.socratea.net/questions-frequentes/#faq",
     mainEntity: faq.map(([name, text]) => ({
       "@type": "Question",
       name,

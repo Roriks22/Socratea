@@ -35,7 +35,7 @@ const CabinetsHeader = () => {
             </p>
           </div>
           <div className={`${styles.heroCtaGroup} ${styles.revealLeft}`}>
-            <Link href="/contact" className={`${styles.btn} ${styles.btnPrimary}`}>
+            <Link href="/contact/" className={`${styles.btn} ${styles.btnPrimary}`}>
               Prendre rendez-vous
               <svg
                 className={`${styles.arrow}`}
