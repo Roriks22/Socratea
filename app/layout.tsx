@@ -35,6 +35,9 @@ export const metadata: Metadata = {
       },
     ],
   },
+  alternates: {
+    canonical: "/",
+  },
   twitter: {
     card: "summary_large_image",
     title: "SOCRATEA | Expert-comptable à Amiens et partout en France",

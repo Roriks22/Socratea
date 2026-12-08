@@ -70,7 +70,7 @@ const StructuredDataMarkup = () => {
         "@type": "ProfessionalService",
         "@id": `${SITE_URL}/#professionalservice`,
 
-        name: "SOCRATEA",
+        name: "SOCRATEA - Expert-comptable près d'Amiens",
         url: `${SITE_URL}/`,
         image: `${SITE_URL}/og-socratea.jpg`,
 
@@ -83,8 +83,14 @@ const StructuredDataMarkup = () => {
           "Cabinet d'expertise comptable accompagnant les dirigeants en comptabilité, fiscalité, pilotage, paie, juridique et automatisation.",
 
         areaServed: {
-          "@type": "AdministrativeArea",
-          name: "Amiens et Somme",
+          "@type": "GeoCircle",
+          name: "Amiens, Somme et entreprises partout en France",
+          geoMidpoint: {
+            "@type": "GeoCoordinates",
+            latitude: 49.8427,
+            longitude: 2.2444,
+          },
+          geoRadius: "100 km",
         },
         address: {
           "@type": "PostalAddress",

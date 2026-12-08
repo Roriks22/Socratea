@@ -72,6 +72,17 @@ const MentionsHome = () => {
               Cedex <br />{" "}
             </strong>
             <strong className={`${styles.strongTel}`}>03 20 15 80 80</strong>
+            <br />
+            <br />
+            <strong>Responsabilité civile professionnelle</strong> : SOCRATEA
+            dispose d’une assurance professionnelle. Les informations relatives à
+            l’assureur, au contrat et à la couverture géographique peuvent être
+            communiquées sur demande.
+            <br />
+            L’exercice de l’activité est soumis aux règles professionnelles
+            applicables aux experts-comptables, notamment aux obligations
+            déontologiques et de confidentialité fixées par l’Ordre des experts-
+            comptables.
           </p>
           <h2 className={`${styles.reveal} ${styles.reveal2}`}>
             Conception et réalisation

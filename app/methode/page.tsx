@@ -8,6 +8,7 @@ export const metadata = {
   title: "Notre méthode | SOCRATEA, cabinet d'expertise comptable",
   description:
     "Découvrez la méthode SOCRATEA : une expertise comptable fondée sur la proximité, la compréhension de votre entreprise, des chiffres utiles et un accompagnement adapté à vos besoins.",
+  alternates: { canonical: "/methode/" },
 };
 
 export default function Page() {

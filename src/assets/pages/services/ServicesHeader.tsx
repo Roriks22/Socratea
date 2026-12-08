@@ -19,8 +19,8 @@ const ServicesHeader = () => {
             <span aria-current="page">Nos services</span>
           </nav>
           <h1 id="page-hero-title" className={`${styles.heroInnerH1} ${styles.reveal} ${styles.reveal2}`}>
-            Quatre expertises. <br />
-            <span>Une seule vision de votre entreprise.</span>
+            Expert-comptable près d’Amiens. <br />
+            <span>Quatre expertises pour piloter votre entreprise.</span>
           </h1>
           <div className={`${styles.pageHeroLead} ${styles.reveal} ${styles.reveal3}`}>
             <p>

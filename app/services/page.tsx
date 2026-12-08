@@ -9,6 +9,7 @@ export const metadata = {
   title: "Expertise comptable, pilotage et conseil | SOCRATEA",
   description:
     "Avec SOCRATEA, les PME disposent d'un accompagnement en comptabilité, fiscalité et pilotage. Le cabinet intervient aussi en paie,juridique et automatisation des flux.",
+  alternates: { canonical: "/services/" },
 };
 
 export default function Page() {

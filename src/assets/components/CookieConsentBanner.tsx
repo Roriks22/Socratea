@@ -40,6 +40,30 @@ const loadAnalytics = () => {
   document.head.appendChild(script);
 };
 
+const disableAnalytics = () => {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag =
+    window.gtag ||
+    function gtag() {
+      window.dataLayer.push(arguments);
+    };
+  window.gtag("consent", "update", {
+    analytics_storage: "denied",
+  });
+  document.getElementById("socratea-ga-script")?.remove();
+  document.cookie
+    .split(";")
+    .forEach((cookie) => {
+      const name = cookie.split("=")[0].trim();
+      if (name.startsWith("_ga")) {
+        document.cookie =
+          `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/`;
+        document.cookie =
+          `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=.socratea.net`;
+      }
+    });
+};
+
 const CookieConsentBanner = () => {
   const [choice, setChoice] = useState<ConsentChoice | null>(null);
 
@@ -63,19 +87,7 @@ const CookieConsentBanner = () => {
     window.localStorage.setItem(CONSENT_KEY, value);
 
     if (value === "refused") {
-      document
-        .getElementById("socratea-ga-script")
-        ?.remove();
-      document.cookie
-        .split(";")
-        .forEach((cookie) => {
-          const name = cookie.split("=")[0].trim();
-          if (name.startsWith("_ga")) {
-            document.cookie =
-              `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/`;
-          }
-        });
-      window.location.reload();
+      disableAnalytics();
     }
 
     setChoice(value);
@@ -87,6 +99,7 @@ const CookieConsentBanner = () => {
         type="button"
         className={`${styles.cookieSettingsButton}`}
         onClick={() => {
+          disableAnalytics();
           window.localStorage.removeItem(CONSENT_KEY);
           setChoice(null);
         }}

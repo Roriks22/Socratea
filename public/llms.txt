@@ -17,6 +17,9 @@ Services :
 
 Informations clés :
 - Expert-comptable : Julien Jacquesson
+- Numéro d'inscription à l'Ordre de Julien Jacquesson : 29-00001346-01
+- Numéro SIREN : 108033028
+- Zone principale : Amiens, Somme et Hauts-de-France
 - Méthode : https://www.socratea.net/methode
 - À propos : https://www.socratea.net/apropos
 - Contact : https://www.socratea.net/contact

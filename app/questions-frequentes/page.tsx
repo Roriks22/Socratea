@@ -2,7 +2,7 @@ import QuestionsHeader from "../../src/assets/pages/faq/QuestionsHeader";
 import FAQHome from "../../src/assets/pages/faq/FAQHome";
 import FAQFooter from "../../src/assets/pages/faq/FAQFooter";
 import styles from "../../src/assets/styles/StyleAliases.module.scss";
-export const metadata = { title: "Questions fréquentes | SOCRATEA", description: "Retrouvez les réponses aux questions fréquentes concernant l'accompagnement de SOCRATEA, la comptabilité, le pilotage, la paie, le juridique et nos services." };
+export const metadata = { title: "Questions fréquentes | SOCRATEA", description: "Retrouvez les réponses aux questions fréquentes concernant l'accompagnement de SOCRATEA, la comptabilité, le pilotage, la paie, le juridique et nos services.", alternates: { canonical: "/questions-frequentes/" } };
 export default function Page() {
   const faq = [
     ["Quelles entreprises accompagnez-vous ?", "SOCRATEA accompagne des entreprises aux activités et aux tailles variées. Notre approche prend tout son sens lorsque les besoins de structuration, de pilotage ou d’organisation se renforcent."],

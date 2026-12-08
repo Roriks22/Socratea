@@ -380,6 +380,12 @@ const ContactFormulaire = () => {
                       politique de confidentialité.
                     </Link>
                   </p>
+                  <p>
+                    Merci de ne pas transmettre de pièces comptables, fiscales,
+                    bancaires ou autres documents contenant des données sensibles
+                    via ce formulaire. Utilisez les coordonnées chiffrées que
+                    SOCRATEA vous communiquera après prise de contact.
+                  </p>
                 </div>
               </div>
 
